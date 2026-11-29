@@ -1,5 +1,5 @@
 import { services } from "@/data/services";
-import { businessLocation, site } from "@/data/site";
+import { businessHours, site } from "@/data/site";
 
 export function StructuredData() {
   const data = {
@@ -15,18 +15,11 @@ export function StructuredData() {
         logo: `${site.url}/favicon.svg`,
         telephone: site.phoneE164,
         description: site.description,
-        sameAs: [businessLocation.mapsUrl],
-        hasMap: businessLocation.mapsUrl,
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: businessLocation.latitude,
-          longitude: businessLocation.longitude,
-        },
         openingHoursSpecification: [{
           "@type": "OpeningHoursSpecification",
-          dayOfWeek: businessLocation.hours.days,
-          opens: businessLocation.hours.opens,
-          closes: businessLocation.hours.closes,
+          dayOfWeek: businessHours.days,
+          opens: businessHours.opens,
+          closes: businessHours.closes,
         }],
         contactPoint: [
           {
@@ -42,14 +35,6 @@ export function StructuredData() {
           "@type": "City",
           name: site.city,
           containedInPlace: { "@type": "AdministrativeArea", name: site.region },
-        },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: businessLocation.streetAddress,
-          addressLocality: site.city,
-          addressRegion: site.region,
-          postalCode: businessLocation.postalCode,
-          addressCountry: "SA",
         },
         // Only published service pages have offers; product prices and stock are not published.
         hasOfferCatalog: {

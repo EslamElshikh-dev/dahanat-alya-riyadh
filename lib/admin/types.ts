@@ -13,4 +13,4 @@ export type GbpRow = {date:string; views:number; calls:number; websiteClicks:num
 export type ReportStore = {ads:AdsRow[]; gbp:GbpRow[]; adsAccount:string; gbpLocation:string; adsSource:string; gbpSource:string; adsUpdatedAt:string|null; gbpUpdatedAt:string|null; adsGeneratedAt?:string; adsSyncHash?:string};
 export type IntegrationConfig = {adsAccount:string; gbpLocation:string; verifiedBusiness:string; updatedAt:string|null};
 export type IntegrationSummary = {configured:boolean; adsAccount:string; gbpLocation:string; updatedAt:string|null; direct:{available:boolean; receivedAt:string|null; generatedAt:string|null; stale:boolean}};
-export type AdminSnapshot = {catalog:ProductStore; catalogVersion:string; reports:ReportStore; reportsVersion:string; integration:IntegrationSummary; business:{name:string; phone:string; address:string; hours:string; mapsUrl:string}};
+export type AdminSnapshot = {catalog:ProductStore; catalogVersion:string; reports:ReportStore; reportsVersion:string; integration:IntegrationSummary; business:{name:string; phone:string; coverage:string; hours:string}};
