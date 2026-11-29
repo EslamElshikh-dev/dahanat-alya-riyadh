@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Phone, ChevronLeft, ArrowUpLeft } from "lucide-react";
 import { BusinessLocation } from "@/components/business-location";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
-import { businessLocation, site, whatsappUrl, defaultWhatsAppMessage } from "@/data/site";
+import { site, whatsappUrl, defaultWhatsAppMessage } from "@/data/site";
 
-const description = `تواصل مع ${site.name} في ${businessLocation.district} بالرياض على ${site.phoneRaw}. الموقع على خرائط Google وساعات العمل يوميًا من 9 صباحًا إلى 5 مساءً.`;
+const description = `تواصل مع ${site.name} في الرياض على ${site.phoneRaw} للاستفسار عن المنتجات وخدمات الدهان والتشطيبات. ساعات العمل يوميًا من 9 صباحًا إلى 5 مساءً.`;
 export const metadata: Metadata = {
   title: "تواصل مع دهانات عليا",
   description,
